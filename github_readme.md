@@ -9,14 +9,14 @@ This repository contains the data extraction, analysis code, and supplementary m
 
 **"Machine Learning Derived Predictive Risk Factors for Early Failure After Lumbar Spine Surgery: A Systematic Review and Standardized Model Framework"**
 
-**Authors:** Oluwatomisin Enitan, Surendra Batudeo, Ayobami Ogunsola, Stephen Yeboah
+**Authors:** Oluwatomisin Enitan, Surendra Batukdeo, Ayobami Ogunsola, Stephen Yeboah
 
 ### Citation
 
 ```bibtex
 @article{enitan2025spine,
   title={Machine Learning Derived Predictive Risk Factors for Early Failure After Lumbar Spine Surgery: A Systematic Review and Standardized Model Framework},
-  author={Enitan, Oluwatomisin and Batudeo, Surendra and Ogunsola, Ayobami and Yeboah, Stephen},
+  author={Enitan, Oluwatomisin and Batukdeo, Surendra and Ogunsola, Ayobami and Yeboah, Stephen},
   journal={[Journal Name]},
   year={2025},
   doi={[DOI]}
